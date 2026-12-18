@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="Motorworks is a deep automotive management simulator. Build a car manufacturer from a small garage in 1980.">
+        <meta name="theme-color" content="#0d110e">
+        <title>Motorworks — Automotive Management Game</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="site.css">
+    </head>
+    <body>
+        <header class="site-header">
+            <a class="site-brand" href="index.html" aria-label="Motorworks home">
+                <span class="brand-mark">M</span>
+                <span class="brand-copy">
+                    <strong>MOTORWORKS</strong>
+                    <small>AUTOMOTIVE MANAGEMENT SIMULATOR</small>
+                </span>
+            </a>
+            <nav class="site-nav" aria-label="Main navigation">
+                <a href="#gameplay">Gameplay</a>
+                <a href="#systems">Features</a>
+                <a href="#about">About</a>
+                <a class="nav-play" href="game.html">
+                    <span class="play-triangle">▶</span> PLAY NOW
+                </a>
+            </nav>
+        </header>
+        <main>
+            <section class="hero">
+                <div class="hero-copy">
+                    <div class="game-tag">
+                        <span class="status-dot"></span> INDEPENDENT MANAGEMENT SIMULATION
+                    </div>
+                    <p class="hero-kicker">THE AUTOMOTIVE INDUSTRY IS YOURS TO BUILD</p>
+                    <h1>
+                        MAKE CARS.<br>
+                        <em>BUILD A COMPANY.</em>
+                    </h1>
+                    <p class="hero-description">Start with a small garage in 1980. Design engines, develop vehicles, manage production and turn your first idea into an automotive manufacturer.</p>
+                    <div class="hero-actions">
+                        <a class="button-primary" href="game.html">
+                            <span>▶</span> PLAY MOTORWORKS
+                        </a>
+                        <a class="button-secondary" href="#gameplay">
+                            EXPLORE THE GAME <span>↓</span>
+                        </a>
+                    </div>
+                    <div class="hero-facts">
+                        <div>
+                            <strong>1980</strong>
+                            <span>STARTING YEAR</span>
+                        </div>
+                        <div>
+                            <strong>$25M</strong>
+                            <span>STARTING CAPITAL</span>
+                        </div>
+                        <div>
+                            <strong>YOUR CALL</strong>
+                            <span>YOUR COMPANY'S FUTURE</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="game-preview" aria-label="Illustrative preview of the Motorworks management game interface">
+                    <div class="preview-topbar">
+                        <div class="preview-brand">
+                            <span class="mini-mark">M</span> MOTORWORKS <small>INDUSTRY SIMULATOR</small>
+                        </div>
+                        <div class="preview-window">
+                            <i></i>
+                            <i></i>
+                            <i></i>
+                        </div>
+                    </div>
+                    <div class="preview-body">
+                        <aside class="preview-sidebar">
+                            <span class="side-label">COMPANY</span>
+                            <div class="side-item active">
+                                <b>▦</b> Overview
+                            </div>
+                            <div class="side-item">
+                                <b>⚙</b> Engineering
+                            </div>
+                            <div class="side-item">
+                                <b>⌁</b> Research
+                            </div>
+                            <div class="side-item">
+                                <b>▤</b> Manufacturing
+                            </div>
+                            <div class="side-item">
+                                <b>◈</b> Finance
+                            </div>
+                            <div class="side-label lower">MANAGEMENT</div>
+                            <div class="side-item">
+                                <b>♙</b> Employees
+                            </div>
+                            <div class="side-item">
+                                <b>▧</b> Market
+                            </div>
+                        </aside>
+                        <div class="preview-main">
+                            <div class="preview-heading">
+                                <div>
+                                    <span class="micro-label">COMPANY OVERVIEW</span>
+                                    <h2>Good morning, Founder.</h2>
+                                    <p>
+                                        October 1980 <span>·</span> Your first month begins.
+                                    </p>
+                                </div>
+                                <div class="preview-date">
+                                    OCT<br>
+                                    <strong>1980</strong>
+                                </div>
+                            </div>
+                            <div class="stat-row">
+                                <div class="stat-card">
+                                    <span>AVAILABLE CASH</span>
+                                    <strong>$25.0M</strong>
+                                    <small>INITIAL CAPITAL</small>
+                                </div>
+                                <div class="stat-card">
+                                    <span>FACTORY CAPACITY</span>
+                                    <strong>
+                                        30 <small>units</small>
+                                    </strong>
+                                    <small>PER MONTH</small>
+                                </div>
+                                <div class="stat-card">
+                                    <span>ACTIVE MODELS</span>
+                                    <strong>00</strong>
+                                    <small>NOTHING IN PRODUCTION</small>
+                                </div>
+                            </div>
+                            <div class="preview-workspace">
+                                <div class="workshop-panel">
+                                    <div class="panel-heading">
+                                        <span>YOUR FIRST WORKSHOP</span>
+                                        <span class="panel-code">FACILITY / 001</span>
+                                    </div>
+                                    <div class="workshop-scene">
+                                        <div class="workshop-glow"></div>
+                                        <svg viewBox="0 0 620 220" role="img" aria-label="Illustration of a classic compact car in a workshop">
+                                            <defs>
+                                                <linearGradient id="body" x1="0" y1="0" x2="1" y2="1">
+                                                    <stop offset="0" stop-color="#b9c8a7"/>
+                                                    <stop offset="1" stop-color="#64765d"/>
+                                                </linearGradient>
+                                            </defs>
+                                            <path d="M72 149 L111 137 L166 126 L219 82 Q236 68 267 67 L393 67 Q420 69 445 92 L492 127 L546 140 Q563 146 568 164 L559 180 L511 188 L110 188 L65 176 Z" fill="url(#body)" stroke="#d2ddc5" stroke-width="3"/>
+                                            <path d="M228 84 Q240 73 269 73 L323 73 L323 126 L185 126 Z" fill="#1c2820" stroke="#aab99d" stroke-width="2"/>
+                                            <path d="M337 73 L392 73 Q414 75 434 96 L459 126 L337 126 Z" fill="#1c2820" stroke="#aab99d" stroke-width="2"/>
+                                            <path d="M83 148 L167 132 L475 132 L551 151" fill="none" stroke="#dce5d1" stroke-width="2"/>
+                                            <path d="M91 160 L142 160 M500 160 L551 160" stroke="#e2e8d9" stroke-width="6" stroke-linecap="round"/>
+                                            <circle cx="180" cy="181" r="30" fill="#111713" stroke="#b6c5a8" stroke-width="4"/>
+                                            <circle cx="180" cy="181" r="13" fill="#596b52" stroke="#cbd7bd" stroke-width="3"/>
+                                            <circle cx="467" cy="181" r="30" fill="#111713" stroke="#b6c5a8" stroke-width="4"/>
+                                            <circle cx="467" cy="181" r="13" fill="#596b52" stroke="#cbd7bd" stroke-width="3"/>
+                                        </svg>
+                                        <div class="scene-caption">
+                                            <span>PROJECT 001</span>
+                                            <strong>THE FIRST MODEL</strong>
+                                            <small>DESIGN YOUR FIRST VEHICLE</small>
+                                        </div>
+                                    </div>
+                                    <div class="panel-foot">
+                                        <span>
+                                            <i class="tiny-dot"></i> WORKSHOP OPERATIONAL
+                                        </span>
+                                        <span>NO ACTIVE PROJECTS</span>
+                                    </div>
+                                </div>
+                                <div class="preview-sidepanel">
+                                    <div class="panel-heading">COMPANY STATUS</div>
+                                    <div class="status-line">
+                                        <span>Employees</span>
+                                        <strong>1</strong>
+                                    </div>
+                                    <div class="status-line">
+                                        <span>Engine designs</span>
+                                        <strong>1</strong>
+                                    </div>
+                                    <div class="status-line">
+                                        <span>Vehicles sold</span>
+                                        <strong>0</strong>
+                                    </div>
+                                    <div class="status-line">
+                                        <span>Research</span>
+                                        <strong>Ready</strong>
+                                    </div>
+                                    <div class="next-task">
+                                        <span>NEXT OBJECTIVE</span>
+                                        <strong>Develop your first vehicle</strong>
+                                        <small>Choose a direction for your new company.</small>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="preview-bottom">
+                        <span>ILLUSTRATIVE GAME INTERFACE</span>
+                        <span>BUILD · RESEARCH · PRODUCE · EXPAND</span>
+                    </div>
+                </div>
+                <div class="hero-bottom">
+                    <span>01 / A NEW INDUSTRY BEGINS</span>
+                    <span>NO TWO COMPANIES NEED TO BE THE SAME</span>
+                </div>
+            </section>
+            <section class="game-intro" id="gameplay">
+                <div class="section-label">WHAT KIND OF GAME IS MOTORWORKS?</div>
+                <div class="intro-content">
+                    <h2>
+                        A business simulator<br>built around <em>the car.</em>
+                    </h2>
+                    <p>Motorworks puts you in charge of an automotive manufacturer. The challenge isn't just designing a great vehicle — it's making the engineering, finances, suppliers, factories and market work together.</p>
+                </div>
+            </section>
+            <section class="systems-section" id="systems">
+                <div class="section-head">
+                    <div>
+                        <div class="section-label">YOUR COMPANY. YOUR DECISIONS.</div>
+                        <h2>
+                            Every part of the<br>automotive business.
+                        </h2>
+                    </div>
+                    <p>From the first engine sketch to a growing production operation, each system connects to the decisions you make.</p>
+                </div>
+                <div class="feature-grid">
+                    <article class="feature-card">
+                        <div class="feature-top">
+                            <span>01</span>
+                            <b>ENGINEERING</b>
+                            <i>⚙</i>
+                        </div>
+                        <h3>Develop the machines</h3>
+                        <p>Create engines and vehicles, select components and shape the performance, character and cost of every model.</p>
+                        <div class="feature-line">
+                            <span>ENGINES</span>
+                            <span>VEHICLES</span>
+                            <span>PLATFORMS</span>
+                        </div>
+                    </article>
+                    <article class="feature-card">
+                        <div class="feature-top">
+                            <span>02</span>
+                            <b>RESEARCH</b>
+                            <i>⌁</i>
+                        </div>
+                        <h3>Unlock what comes next</h3>
+                        <p>Invest in new technologies, materials, powertrains and manufacturing capabilities as your company grows.</p>
+                        <div class="feature-line">
+                            <span>TECHNOLOGY</span>
+                            <span>PROGRESSION</span>
+                        </div>
+                    </article>
+                    <article class="feature-card">
+                        <div class="feature-top">
+                            <span>03</span>
+                            <b>MANUFACTURING</b>
+                            <i>▤</i>
+                        </div>
+                        <h3>Make it at scale</h3>
+                        <p>Plan production, manage capacity, work with suppliers and balance output against the money you have available.</p>
+                        <div class="feature-line">
+                            <span>FACTORIES</span>
+                            <span>SUPPLIERS</span>
+                            <span>CAPACITY</span>
+                        </div>
+                    </article>
+                    <article class="feature-card">
+                        <div class="feature-top">
+                            <span>04</span>
+                            <b>MANAGEMENT</b>
+                            <i>◈</i>
+                        </div>
+                        <h3>Run the business</h3>
+                        <p>Manage employees, cash, pricing, marketing and market focus. A brilliant car still needs a successful company.</p>
+                        <div class="feature-line">
+                            <span>FINANCE</span>
+                            <span>PEOPLE</span>
+                            <span>MARKET</span>
+                        </div>
+                    </article>
+                </div>
+            </section>
+            <section class="start-section">
+                <div class="start-copy">
+                    <div class="section-label">OCTOBER 1980 · YOUR FIRST DAY</div>
+                    <h2>
+                        Twenty-five million.<br>
+                        <em>One big opportunity.</em>
+                    </h2>
+                    <p>You begin with a small garage, a basic 1.1-litre three-cylinder engine and no established name in the industry. What happens next is up to you.</p>
+                    <a class="button-primary" href="game.html">
+                        <span>▶</span> START YOUR COMPANY
+                    </a>
+                </div>
+                <div class="start-brief">
+                    <div class="brief-head">
+                        <span>NEW COMPANY BRIEF</span>
+                        <span>MW / 1980</span>
+                    </div>
+                    <div class="brief-row">
+                        <span>Starting date</span>
+                        <strong>October 1980</strong>
+                    </div>
+                    <div class="brief-row">
+                        <span>Starting capital</span>
+                        <strong>$25,000,000</strong>
+                    </div>
+                    <div class="brief-row">
+                        <span>Initial facility</span>
+                        <strong>Small garage</strong>
+                    </div>
+                    <div class="brief-row">
+                        <span>Starting workforce</span>
+                        <strong>Founder only</strong>
+                    </div>
+                    <div class="brief-row">
+                        <span>First engine</span>
+                        <strong>1.1L Naturally Aspirated I3</strong>
+                    </div>
+                    <div class="brief-note">
+                        <span class="status-dot"></span> YOUR STORY STARTS HERE
+                    </div>
+                </div>
+            </section>
+            <section class="final-cta">
+                <div class="cta-mark">M</div>
+                <div class="section-label">READY TO BUILD?</div>
+                <h2>
+                    The industry won't<br>build itself.
+                </h2>
+                <p>Start your company. Make your first car. See where your decisions take you.</p>
+                <a class="button-primary" href="game.html">
+                    <span>▶</span> PLAY MOTORWORKS
+                </a>
+            </section>
+            <section class="about-section" id="about">
+                <div>
+                    <div class="section-label">ABOUT THE PROJECT</div>
+                    <h2>
+                        A fictional world.<br>A serious simulation.
+                    </h2>
+                </div>
+                <p>Motorworks is an independent, fictional single-player automotive management game created as a personal project. All companies, brands, vehicles and people represented in the game are fictional and are not affiliated with real-world automakers. In-game economics and engineering are simplified simulations created for entertainment.</p>
+            </section>
+        </main>
+        <footer class="site-footer">
+            <a class="site-brand" href="index.html">
+                <span class="brand-mark">M</span>
+                <span class="brand-copy">
+                    <strong>MOTORWORKS</strong>
+                    <small>AUTOMOTIVE MANAGEMENT SIMULATOR</small>
+                </span>
+            </a>
+            <span>AN INDEPENDENT AUTOMOTIVE MANAGEMENT GAME</span>
+            <div>
+                <a href="game.html">Play</a>
+                <a href="#about">About</a>
+                <a href="privacy.html">Privacy</a>
+            </div>
+            <small>© 2026 Motorworks · Independent fictional game project</small>
+        </footer>
+    </body>
+</html>

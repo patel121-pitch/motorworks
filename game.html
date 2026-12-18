@@ -1,0 +1,194 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Build an automotive company from a small garage in 1980. Design vehicles and engines, research technology, manufacture cars and grow your business in Motorworks.">
+  <meta name="theme-color" content="#101310">
+  <title>Play Motorworks — Build Your Legacy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- INTRO SCREEN -->
+  <section id="intro-screen" class="screen intro-screen">
+    <div class="intro-top">
+      <div class="brand">
+        <div class="brand-mark">M</div>
+        <div>
+          <h1>MOTORWORKS</h1>
+          <span>AUTOMOTIVE GROUP</span>
+        </div>
+      </div>
+      <span class="intro-year">EST. 1980</span>
+    </div>
+
+    <div class="intro-content">
+      <div class="eyebrow">THE AUTOMOTIVE INDUSTRY AWAITS</div>
+      <h2>Build your<br><em>legacy.</em></h2>
+      <p>From a modest garage to an automotive empire.<br>
+      Every great manufacturer starts somewhere.</p>
+      <button class="primary-button" id="new-game">Start a new company <span>→</span></button>
+      <div class="intro-note">A WORLD OF AUTOMOBILES · BEGINNING IN 1980</div>
+
+      <details class="release-info">
+        <summary>About · Privacy · Game information</summary>
+        <div class="release-info-content">
+          <h3>About Motorworks</h3>
+          <p>Motorworks is a fictional, single-player automotive management game. Its companies, brands, vehicles and people are fictional and are not affiliated with real-world automakers.</p>
+          <h3>Privacy & saved games</h3>
+          <p>This game does not require an account and does not send your company, save files or gameplay progress to the developer. Autosaves and manual saves are stored in this browser on this device. Export important saves before clearing browser data or changing devices.</p>
+          <p>The page loads fonts from Google Fonts, which may receive a standard request when the game opens. The website or platform hosting Motorworks may separately collect basic visit information under its own privacy policy.</p>
+          <h3>Use & support</h3>
+          <p>Motorworks is provided for entertainment. In-game prices, engineering and business outcomes are simulated, not real-world advice. For bug reports and suggestions, use the feedback or community channel on the website or itch.io page where you accessed the game.</p>
+        </div>
+      </details>
+    </div>
+
+    <div class="intro-footer">
+      <span>MOTORWORKS MANAGEMENT SIMULATOR</span>
+      <span>YOUR COMPANY. YOUR CARS. YOUR FUTURE.</span>
+      <a class="game-home-link" href="index.html">← MOTORWORKS WEBSITE</a>
+    </div>
+  </section>
+
+  <!-- COMPANY CREATION -->
+  <section id="creation-screen" class="screen creation-screen hidden">
+    <div class="creation-wrap">
+      <div class="eyebrow">NEW COMPANY · 01 / 02</div>
+      <h2>Give your company<br>a name.</h2>
+      <p class="subtext">This is the beginning of your automotive story.</p>
+
+      <label for="company-name">COMPANY NAME</label>
+      <input id="company-name" type="text" maxlength="32" placeholder="e.g. Northstar Motors" autocomplete="off">
+
+      <label for="company-country">HEADQUARTERS</label>
+      <select id="company-country">
+        <option value="United States">United States</option>
+        <option value="West Germany">West Germany</option>
+        <option value="United Kingdom">United Kingdom</option>
+        <option value="France">France</option>
+        <option value="Japan">Japan</option>
+        <option value="Italy">Italy</option>
+        <option value="Sweden">Sweden</option>
+      </select>
+
+      <div class="creation-actions">
+        <button class="secondary-button" id="back-intro">Back</button>
+        <button class="primary-button" id="continue-creation">Continue →</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- STARTING SCENARIO -->
+  <section id="scenario-screen" class="screen scenario-screen hidden">
+    <div class="scenario-wrap">
+      <div class="eyebrow">NEW COMPANY · 02 / 02</div>
+      <h2>A modest beginning.</h2>
+      <p class="subtext">October 1980. The automotive world is changing. Your journey starts in a small workshop.</p>
+
+      <div class="starting-assets">
+        <div class="asset">
+          <span>STARTING CAPITAL</span>
+          <strong>$25,000,000</strong>
+        </div>
+        <div class="asset">
+          <span>FACILITY</span>
+          <strong>Small garage</strong>
+        </div>
+        <div class="asset">
+          <span>EMPLOYEES</span>
+          <strong>1 · Founder</strong>
+        </div>
+        <div class="asset">
+          <span>FIRST ENGINE</span>
+          <strong>1.1L Naturally Aspirated I3</strong>
+        </div>
+      </div>
+
+      <div class="scenario-note">
+        <span class="note-dot"></span>
+        <p>You begin with limited technology. Everything else must be developed, researched or acquired.</p>
+      </div>
+
+      <div class="creation-actions">
+        <button class="secondary-button" id="back-creation">Back</button>
+        <button class="primary-button" id="begin-company">Establish company →</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- MAIN GAME -->
+  <div id="game-screen" class="game-shell hidden">
+    <a class="skip-link" href="#page-content">Skip to main content</a>
+    <aside class="sidebar" aria-label="Company navigation">
+      <div class="brand">
+        <div class="brand-mark">M</div>
+        <div>
+          <h1>MOTORWORKS</h1>
+          <span id="sidebar-company">AUTOMOTIVE GROUP</span>
+        </div>
+      </div>
+
+      <div class="nav-label">COMPANY</div>
+<nav aria-label="Company">
+  <button class="nav-item active" data-page="overview">▦ <span>Overview</span></button>
+  <button class="nav-item" data-page="finance">◈ <span>Finance</span></button>
+  <button class="nav-item" data-page="employees">♙ <span>Employees</span></button>
+</nav>
+
+<div class="nav-label">DESIGN & DEVELOPMENT</div>
+<nav aria-label="Design and development">
+  <button class="nav-item" data-page="workshop">◇ <span>Vehicle Workshop</span></button>
+  <button class="nav-item" data-page="engines">⚙ <span>Engine Development</span></button>
+  <button class="nav-item" data-page="technology">⌘ <span>Technology Tree</span></button>
+  <button class="nav-item" data-page="engineering">✧ <span>Engineering & IP</span></button>
+</nav>
+
+<div class="nav-label">OPERATIONS</div>
+<nav aria-label="Operations">
+  <button class="nav-item" data-page="manufacturing">▥ <span>Manufacturing</span></button>
+  <button class="nav-item" data-page="suppliers">◇ <span>Suppliers</span></button>
+  <button class="nav-item" data-page="production">▤ <span>Production & Sales</span></button>
+</nav>
+
+<div class="nav-label">MARKET</div>
+<nav aria-label="Market">
+  <button class="nav-item" data-page="marketing">◎ <span>Marketing & Sales</span></button>
+  <button class="nav-item" data-page="market">▧ <span>Market & Competitors</span></button>
+</nav>
+
+      <div class="sidebar-bottom">
+        <div class="year" id="game-date">OCTOBER 1980</div>
+        <div class="company-status"><span></span> Company operating</div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div>
+          <div class="eyebrow" id="company-heading">MOTORWORKS AUTOMOTIVE GROUP</div>
+          <h2 id="page-title">Company Overview</h2>
+        </div>
+        <div class="top-actions">
+          <div class="cash">
+            <span>AVAILABLE CAPITAL</span>
+            <strong id="cash">$25,000,000</strong>
+          </div>
+          <button class="secondary-button save-manager-shortcut" id="open-saves">Save Manager</button>
+          <button class="advance-button" id="advance">Advance Month →</button>
+        </div>
+      </header>
+      <section id="page-content" tabindex="-1" aria-labelledby="page-title" aria-live="polite" aria-atomic="false"></section>
+    </main>
+  </div>
+
+  <script src="technologies.js"></script>
+<script src="technology-expansion.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
